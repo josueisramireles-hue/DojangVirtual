@@ -1,0 +1,371 @@
+
+/* ===============================
+   BASE GENERAL
+================================ */
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: radial-gradient(circle at top, #121826, #0b0f14);
+  color: #e6e6e6;
+  overflow-x: hidden;
+}
+
+/* ===============================
+   HERO / PORTADA
+================================ */
+
+.hero {
+  text-align: center;
+  padding: 5rem 1rem;
+}
+
+.hero h1 {
+  letter-spacing: 0.4em;
+  font-weight: 600;
+}
+
+.hero p {
+  color: #9aa4b2;
+  letter-spacing: 0.15em;
+  margin: 0.8rem 0;
+}
+
+.hero span {
+  color: #c7a14a;
+  letter-spacing: 0.25em;
+  font-size: 0.9rem;
+}
+
+/* ===============================
+   MENÚ PRINCIPAL
+================================ */
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding-bottom: 3rem;
+}
+
+.menu a {
+  color: #c7a14a;
+  text-decoration: none;
+  position: relative;
+  letter-spacing: 0.15em;
+  padding: 0.5rem 0;
+}
+
+.menu a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background: #c7a14a;
+  transition: width 0.3s ease;
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+
+/* ===============================
+   TEXTO DESTACADO / IDENTIDAD
+================================ */
+
+/* LIBRERÍA DE MOVIMIENTOS */
+.mov-header h2 {
+  font-size: 2.4rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.mov-header h2::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 2px;
+  background: #c7a14a;
+  margin: 1.2rem auto 0;
+  opacity: 0.8;
+}
+
+/* SUBTEXTO */
+.mov-header p {
+  font-size: 0.95rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #9aa4b2;
+  margin-top: 1.2rem;
+}
+
+/* ===============================
+   SECCIÓN EL DO
+================================ */
+
+.filosofia h2 {
+  font-size: 2rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  margin-bottom: 2.5rem;
+  position: relative;
+}
+
+.filosofia h2::after {
+  content: '道';
+  display: block;
+  font-size: 2.2rem;
+  color: #c7a14a;
+  opacity: 0.25;
+  margin-top: 0.8rem;
+}
+
+/* TEXTO FILOSÓFICO */
+.filosofia p {
+  font-size: 1.05rem;
+  line-height: 2;
+  letter-spacing: 0.05em;
+  max-width: 720px;
+  margin: 0 auto;
+  color: #d6d6d6;
+  text-align: center;
+}
+
+/* ===============================
+   GRID DE MOVIMIENTOS
+================================ */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+/* ===============================
+   TARJETAS / CARDS
+================================ */
+
+.card {
+  background: linear-gradient(180deg, #121826, #0b0f14);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.7);
+}
+
+.card h3 {
+  letter-spacing: 0.25em;
+  margin-bottom: 0.6rem;
+  font-weight: 500;
+}
+
+.card p {
+  color: #9aa4b2;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+/* ===============================
+   VISOR / PANEL DETALLE
+================================ */
+
+.viewer {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 8, 15, 0.95);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.viewer.active {
+  display: flex;
+}
+
+.panel {
+  max-width: 700px;
+  padding: 3rem;
+  border-radius: 2rem;
+  background: linear-gradient(180deg, #121826, #0b0f14);
+  animation: appear 0.6s ease forwards;
+  text-align: center;
+}
+
+.panel h2 {
+  letter-spacing: 0.3em;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+/* ===============================
+   SUBTÍTULO (ESPAÑOL)
+================================ */
+
+.subtitle-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.2rem;
+}
+
+.subtitulo {
+  font-size: 0.95rem;
+  color: #9aa4b2;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+/* ===============================
+   HANGUL + BOTÓN COREANO
+================================ */
+
+.hangul-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.hangul {
+  font-size: 2.5rem;
+  color: #c7a14a;
+  line-height: 1;
+}
+
+/* ===============================
+   BOTONES DE VOZ
+================================ */
+
+.speak-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 1px solid rgba(199, 161, 74, 0.4);
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+  transition: transform 0.2s ease, background 0.2s ease, opacity 0.2s ease;
+}
+
+.speak-btn:hover {
+  transform: scale(1.15);
+  background: rgba(199, 161, 74, 0.15);
+  opacity: 0.9;
+}
+
+/* ===============================
+   TEXTO DEL PANEL
+================================ */
+
+.panel p {
+  line-height: 1.7;
+  color: #d0d0d0;
+}
+
+/* ===============================
+   BOTÓN CERRAR
+================================ */
+
+.panel .close {
+  margin-top: 2rem;
+  cursor: pointer;
+  color: #c7a14a;
+  letter-spacing: 0.2em;
+}
+
+/* ===============================
+   EFECTOS DE LECTURA ACTIVA
+================================ */
+
+.active-hangul {
+  text-shadow: 0 0 12px rgba(199, 161, 74, 0.8);
+  animation: pulse 0.6s ease-in-out infinite alternate;
+}
+
+.active-subtitle {
+  color: #e6e6e6;
+  text-shadow: 0 0 8px rgba(154, 164, 178, 0.7);
+}
+
+/* ===============================
+   ANIMACIONES
+================================ */
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+
+/* ===============================
+   FILOSOFÍA
+================================ */
+
+.filosofia {
+  max-width: 800px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.filosofia h2 {
+  letter-spacing: 0.3em;
+  margin-bottom: 2rem;
+}
+
+.filosofia p {
+  line-height: 1.8;
+  color: #cfcfcf;
+}
+
+/* ===============================
+   HEADER MOVIMIENTOS
+================================ */
+
+.mov-header {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.mov-header h2 {
+  letter-spacing: 0.3em;
+}
+
+.mov-header p {
+  color: #9aa4b2;
+  letter-spacing: 0.15em;
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "ap-jireugi",
+    "nombre": "Ap Jireugi",
+    "nombre_es": "Golpe frontal",
+    "hangul": "앞 지르기",
+    "tipo": "Golpe",
+    "descripcion": "Golpe directo al frente con el puño.",
+    "filosofia": "Determinación y enfoque.",
+    "posicion": "ap-kubi"
+  },
+  {
+    "id": "momtong-jireugi",
+    "nombre": "Momtong Jireugi",
+    "nombre_es": "Golpe medio",
+    "hangul": "몸통 지르기",
+    "tipo": "Golpe",
+    "descripcion": "Golpe dirigido a la zona media del cuerpo.",
+    "filosofia": "Fuerza controlada y estabilidad.",
+    "posicion": "ap-kubi"
+  },
+  {
+    "id": "olgul-jireugi",
+    "nombre": "Olgul Jireugi",
+    "nombre_es": "Golpe alto",
+    "hangul": "얼굴 지르기",
+    "tipo": "Golpe",
+    "descripcion": "Golpe dirigido al rostro.",
+    "filosofia": "Claridad mental y precisión.",
+    "posicion": "ap-kubi"
+  },
+  {
+    "id": "palkup-chigi",
+    "nombre": "Palkup Chigi",
+    "nombre_es": "Golpe con codo",
+    "hangul": "팔꿈치 치기",
+    "tipo": "Golpe",
+    "descripcion": "Golpe con el codo a corta distancia.",
+    "filosofia": "Eficiencia y contundencia.",
+    "posicion": "ap-seogi"
+  },
+
+  {
+    "id": "ap-chagi",
+    "nombre": "Ap Chagi",
+    "nombre_es": "Patada frontal",
+    "hangul": "앞 차기",
+    "tipo": "Patada",
+    "descripcion": "Patada frontal básica.",
+    "filosofia": "Inicio del ataque y avance.",
+    "posicion": "ap-seogi"
+  },
+  {
+    "id": "dollyo-chagi",
+    "nombre": "Dollyo Chagi",
+    "nombre_es": "Patada circular",
+    "hangul": "돌려 차기",
+    "tipo": "Patada",
+    "descripcion": "Patada circular.",
+    "filosofia": "Fluidez y adaptación.",
+    "posicion": "ap-seogi"
+  },
+  {
+    "id": "yop-chagi",
+    "nombre": "Yop Chagi",
+    "nombre_es": "Patada lateral",
+    "hangul": "옆 차기",
+    "tipo": "Patada",
+    "descripcion": "Patada lateral de empuje.",
+    "filosofia": "Dirección clara y poder lineal.",
+    "posicion": "dwit-kubi"
+  },
+
+  {
+    "id": "are-maki",
+    "nombre": "Are Maki",
+    "nombre_es": "Defensa baja",
+    "hangul": "아래 막기",
+    "tipo": "Defensa",
+    "descripcion": "Bloqueo bajo utilizado para desviar ataques dirigidos a la parte inferior del cuerpo.",
+    "filosofia": "Inicio del control y conciencia defensiva.",
+    "posicion": "ap-seogi"
+  },
+  {
+    "id": "momtong-maki",
+    "nombre": "Momtong Maki",
+    "nombre_es": "Defensa media",
+    "hangul": "몸통 막기",
+    "tipo": "Defensa",
+    "descripcion": "Bloqueo dirigido a la zona media del cuerpo.",
+    "filosofia": "Equilibrio y estabilidad.",
+    "posicion": "ap-kubi"
+  },
+  {
+    "id": "olgul-maki",
+    "nombre": "Olgul Maki",
+    "nombre_es": "Defensa alta",
+    "hangul": "얼굴 막기",
+    "tipo": "Defensa",
+    "descripcion": "Bloqueo alto para proteger el rostro.",
+    "filosofia": "Protección de la mente y claridad.",
+    "posicion": "ap-kubi"
+  },
+  {
+    "id": "sonnal-maki",
+    "nombre": "Sonnal Maki",
+    "nombre_es": "Defensa con canto de la mano",
+    "hangul": "손날 막기",
+    "tipo": "Defensa",
+    "descripcion": "Bloqueo realizado con el canto de la mano.",
+    "filosofia": "Precisión y control.",
+    "posicion": "dwit-kubi"
+  },
+  {
+    "id": "hecho-maki",
+    "nombre": "Hecho Maki",
+    "nombre_es": "Defensa separadora",
+    "hangul": "헤쳐 막기",
+    "tipo": "Defensa",
+    "descripcion": "Bloqueo doble que separa un ataque frontal.",
+    "filosofia": "Apertura y ruptura de obstáculos.",
+    "posicion": "juchum-seogi"
+  },
+
+{
+  "id": "ap-seogi",
+  "nombre": "Ap Seogi",
+  "nombre_es": "Posición corta",
+  "hangul": "앞 서기",
+  "tipo": "Posicion",
+  "categoria": "Corta",
+  "medidas": {
+    "ancho": "1 × ancho de hombros",
+    "largo": "1.5 × ancho de hombros"
+  }
+},
+{
+  "id": "ap-kubi",
+  "nombre": "Ap Kubi",
+  "nombre_es": "Posición larga",
+  "hangul": "앞 굽이",
+  "tipo": "Posicion",
+  "categoria": "Larga",
+  "medidas": {
+    "ancho": "1 × ancho de hombros",
+    "largo": "2 × ancho de hombros"
+  }
+},
+{
+  "id": "dwit-kubi",
+  "nombre": "Dwit Kubi",
+  "nombre_es": "Posición larga posterior",
+  "hangul": "뒷 굽이",
+  "tipo": "Posicion",
+  "categoria": "Larga",
+  "medidas": {
+    "ancho": "1 × ancho de hombros",
+    "largo": "2 × ancho de hombros"
+  }
+},
+{
+  "id": "juchum-seogi",
+  "nombre": "Juchum Seogi",
+  "nombre_es": "Posición montar a caballo",
+  "hangul": "주춤 서기",
+  "tipo": "Posicion",
+  "categoria": "Montar a caballo",
+  "medidas": {
+    "ancho": "1.5 × ancho de hombros",
+    "largo": "0 (posición lateral)"
+  }
+}
+]
